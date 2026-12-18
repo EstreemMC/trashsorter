@@ -2,7 +2,7 @@
 
 An independent project by students of Emerald High School, presented at **DEDA 2025** (Dublin Engineering and Design Academy).
 
-**Team:** Riddhish Saravanan, Yashmit Sunkara, Prasham Yadathore, Eshaan Savanur
+**Team:** Riddhish Saravanan, Yashmit Sunkara, Prasham Yadothare, Eshaan Savanur
 
 AutoSort AI is a low-cost, modular attachment that sits on top of an ordinary open-top trash can. You drop trash in, a camera identifies it with a YOLOv5 model, and servos steer it into the correct bin section. Nothing to press, nothing to scan.
 
